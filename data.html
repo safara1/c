@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Services</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #102a43;
+            color: white;
+            text-align: center;
+            padding: 28px 15px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .category {
+            background: white;
+            padding: 18px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            box-shadow: 0 2px 7px #00000012;
+        }
+
+        .category h2 {
+            color: #087e8b;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .category li {
+            margin: 10px 0;
+            line-height: 1.5;
+        }
+
+        .back {
+            display: inline-block;
+            background: #087e8b;
+            color: white;
+            padding: 12px 18px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            text-align: center;
+            background: #102a43;
+            color: white;
+            padding: 18px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Data Services</h1>
+    <p>Data Management, Analysis and Digital Information Solutions</p>
+</header>
+
+<div class="container">
+
+    <a href="Service.html" class="back">← Back to Services</a>
+
+    <input
+        type="text"
+        id="search"
+        class="search-box"
+        placeholder="Search data services..."
+        onkeyup="searchServices()"
+    >
+
+    <div class="category">
+        <h2>1. Data Entry & Processing</h2>
+        <ul>
+            <li>General Data Entry</li>
+            <li>Online Data Entry</li>
+            <li>Offline Data Entry</li>
+            <li>Document Data Entry</li>
+            <li>Form Data Entry</li>
+            <li>Data Typing Services</li>
+            <li>Data Cleaning</li>
+            <li>Data Validation</li>
+            <li>Data Formatting</li>
+            <li>Data Conversion</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>2. Data Management Services</h2>
+        <ul>
+            <li>Data Organization</li>
+            <li>Data Classification</li>
+            <li>Data Collection</li>
+            <li>Data Storage Management</li>
+            <li>Data Updating</li>
+            <li>Data Verification</li>
+            <li>Data Integration</li>
+            <li>Data Migration</li>
+            <li>Data Deduplication</li>
+            <li>Data Quality Management</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>3. Data Analysis Services</h2>
+        <ul>
+            <li>Basic Data Analysis</li>
+            <li>Statistical Data Analysis</li>
+            <li>Descriptive Data Analysis</li>
+            <li>Exploratory Data Analysis</li>
+            <li>Survey Data Analysis</li>
+            <li>Business Data Analysis</li>
+            <li>Educational Data Analysis</li>
+            <li>Trend Analysis</li>
+            <li>Data Interpretation</li>
+            <li>Data Reporting</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>4. Spreadsheet & Excel Services</h2>
+        <ul>
+            <li>Microsoft Excel Data Entry</li>
+            <li>Excel Spreadsheet Creation</li>
+            <li>Excel Formula Support</li>
+            <li>Excel Function Guidance</li>
+            <li>Excel Data Cleaning</li>
+            <li>Excel Data Sorting</li>
+            <li>Excel Data Filtering</li>
+            <li>Excel Pivot Table Creation</li>
+            <li>Excel Chart Creation</li>
+            <li>Excel Report Preparation</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>5. Database Services</h2>
+        <ul>
+            <li>Database Design</li>
+            <li>Database Creation</li>
+            <li>Database Management</li>
+            <li>Database Table Creation</li>
+            <li>SQL Query Writing</li>
+            <li>Database Normalization</li>
+            <li>Database Backup</li>
+            <li>Database Recovery Guidance</li>
+            <li>Database Troubleshooting</li>
+            <li>Database Documentation</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>6. Data Visualization & Reporting</h2>
+        <ul>
+            <li>Data Visualization</li>
+            <li>Chart and Graph Creation</li>
+            <li>Dashboard Development</li>
+            <li>Business Report Creation</li>
+            <li>Statistical Report Preparation</li>
+            <li>Data Summary Preparation</li>
+            <li>Interactive Dashboard Design</li>
+            <li>Power BI Basics</li>
+            <li>Tableau Basics</li>
+            <li>Data Presentation Design</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>7. Data Security & Backup</h2>
+        <ul>
+            <li>Data Backup Planning</li>
+            <li>Data Recovery Guidance</li>
+            <li>Data Protection</li>
+            <li>Data Access Management</li>
+            <li>File Permission Management</li>
+            <li>Database Security Basics</li>
+            <li>Data Privacy Awareness</li>
+            <li>Secure Data Storage</li>
+            <li>Cloud Data Backup</li>
+            <li>Data Loss Prevention Awareness</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>8. Data Science & Learning</h2>
+        <ul>
+            <li>Introduction to Data Science</li>
+            <li>Data Science Learning Resources</li>
+            <li>Python for Data Analysis</li>
+            <li>R Programming Basics</li>
+            <li>Statistics Learning Resources</li>
+            <li>Machine Learning Fundamentals</li>
+            <li>Data Mining Fundamentals</li>
+            <li>Big Data Fundamentals</li>
+            <li>Research Data Management</li>
+            <li>Data Analysis Project Guidance</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>Data Services | IT Services</p>
+</footer>
+
+<script>
+function searchServices() {
+    let input = document.getElementById("search").value.toLowerCase();
+    let categories = document.querySelectorAll(".category");
+
+    categories.forEach(function(category) {
+        let text = category.innerText.toLowerCase();
+
+        if (text.includes(input)) {
+            category.style.display = "";
+        } else {
+            category.style.display = "none";
+        }
+    });
+}
+</script>
+
+</body>
+</html>

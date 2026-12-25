@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Services</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #102a43;
+            color: white;
+            text-align: center;
+            padding: 28px 15px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .category {
+            background: white;
+            padding: 18px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            box-shadow: 0 2px 7px #00000012;
+        }
+
+        .category h2 {
+            color: #087e8b;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .category li {
+            margin: 10px 0;
+            line-height: 1.5;
+        }
+
+        .back {
+            display: inline-block;
+            background: #087e8b;
+            color: white;
+            padding: 12px 18px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            text-align: center;
+            background: #102a43;
+            color: white;
+            padding: 18px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mobile Services</h1>
+    <p>Smartphone Support, Mobile Solutions and Technical Guidance</p>
+</header>
+
+<div class="container">
+
+    <a href="Service.html" class="back">← Back to Services</a>
+
+    <input
+        type="text"
+        id="search"
+        class="search-box"
+        placeholder="Search mobile services..."
+        onkeyup="searchServices()"
+    >
+
+    <div class="category">
+        <h2>1. Mobile Phone Setup & Configuration</h2>
+        <ul>
+            <li>New Smartphone Setup</li>
+            <li>Android Phone Configuration</li>
+            <li>iPhone Configuration Guidance</li>
+            <li>Language Settings Configuration</li>
+            <li>Date and Time Configuration</li>
+            <li>Display Settings Configuration</li>
+            <li>Keyboard Configuration</li>
+            <li>Sound and Notification Settings</li>
+            <li>Mobile User Account Setup</li>
+            <li>Google Account Configuration</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>2. Mobile Software & Applications</h2>
+        <ul>
+            <li>Mobile Application Installation</li>
+            <li>Application Uninstallation</li>
+            <li>Application Updates</li>
+            <li>Android System Updates</li>
+            <li>Application Permission Management</li>
+            <li>Default Application Configuration</li>
+            <li>Application Compatibility Checking</li>
+            <li>Mobile Browser Installation</li>
+            <li>PDF Reader Installation</li>
+            <li>Mobile Office Applications</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>3. Mobile Troubleshooting & Maintenance</h2>
+        <ul>
+            <li>Slow Phone Troubleshooting</li>
+            <li>Phone Freezing Problems</li>
+            <li>Application Crashing Solutions</li>
+            <li>Phone Restart Problems</li>
+            <li>Phone Overheating Diagnosis</li>
+            <li>Storage Space Problems</li>
+            <li>Touchscreen Troubleshooting</li>
+            <li>Camera Problems Diagnosis</li>
+            <li>Microphone Troubleshooting</li>
+            <li>Speaker and Sound Problems</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>4. Mobile Internet & Connectivity</h2>
+        <ul>
+            <li>Mobile Data Configuration</li>
+            <li>Wi-Fi Connection Setup</li>
+            <li>Bluetooth Configuration</li>
+            <li>Mobile Hotspot Setup</li>
+            <li>APN Configuration Guidance</li>
+            <li>Internet Connection Troubleshooting</li>
+            <li>Network Mode Configuration</li>
+            <li>SIM Card Detection Problems</li>
+            <li>Mobile Network Settings</li>
+            <li>USB Tethering Guidance</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>5. Mobile Security & Privacy</h2>
+        <ul>
+            <li>Mobile Security Settings</li>
+            <li>Screen Lock Configuration</li>
+            <li>Fingerprint Settings Guidance</li>
+            <li>Face Unlock Configuration</li>
+            <li>Application Privacy Settings</li>
+            <li>Permission Management</li>
+            <li>Mobile Antivirus Awareness</li>
+            <li>Safe Browsing Guidance</li>
+            <li>Two-Factor Authentication Setup</li>
+            <li>Lost Phone Security Guidance</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>6. Mobile Data & File Management</h2>
+        <ul>
+            <li>Mobile File Management</li>
+            <li>Photo and Video Organization</li>
+            <li>File Transfer Between Phones</li>
+            <li>Phone to Computer File Transfer</li>
+            <li>Cloud Storage Configuration</li>
+            <li>Contact Backup Guidance</li>
+            <li>Photo Backup Guidance</li>
+            <li>File Compression and Extraction</li>
+            <li>Storage Management</li>
+            <li>File Recovery Options Guidance</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>7. Mobile Communication Services</h2>
+        <ul>
+            <li>Email Configuration</li>
+            <li>Contact Management</li>
+            <li>SMS Settings Configuration</li>
+            <li>Calling Settings Configuration</li>
+            <li>Video Calling Application Guidance</li>
+            <li>Messaging Application Support</li>
+            <li>Notification Management</li>
+            <li>Communication Application Updates</li>
+            <li>Voicemail Settings Guidance</li>
+            <li>Mobile Communication Troubleshooting</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>8. Mobile Learning & Technical Support</h2>
+        <ul>
+            <li>Android Basics</li>
+            <li>iPhone Basics</li>
+            <li>Smartphone Features Explanation</li>
+            <li>Mobile Operating System Learning</li>
+            <li>Mobile Application Development Basics</li>
+            <li>Mobile Technology Learning Resources</li>
+            <li>Smartphone Specifications Explanation</li>
+            <li>Mobile Troubleshooting Tutorials</li>
+            <li>Mobile Backup and Recovery Learning</li>
+            <li>Mobile Technology Updates</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>Mobile Services | IT Services</p>
+</footer>
+
+<script>
+function searchServices() {
+    let input = document.getElementById("search").value.toLowerCase();
+    let categories = document.querySelectorAll(".category");
+
+    categories.forEach(function(category) {
+        let text = category.innerText.toLowerCase();
+
+        if (text.includes(input)) {
+            category.style.display = "";
+        } else {
+            category.style.display = "none";
+        }
+    });
+}
+</script>
+
+</body>
+</html>

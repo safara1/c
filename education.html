@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Education Services</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #102a43;
+            color: white;
+            text-align: center;
+            padding: 28px 15px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .category {
+            background: white;
+            padding: 18px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            box-shadow: 0 2px 7px #00000012;
+        }
+
+        .category h2 {
+            color: #087e8b;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .category li {
+            margin: 10px 0;
+            line-height: 1.5;
+        }
+
+        .back {
+            display: inline-block;
+            background: #087e8b;
+            color: white;
+            padding: 12px 18px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            text-align: center;
+            background: #102a43;
+            color: white;
+            padding: 18px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>IT Education Services</h1>
+    <p>Computer Learning, Technology Training and Practical IT Skills</p>
+</header>
+
+<div class="container">
+
+    <a href="Service.html" class="back">← Back to Services</a>
+
+    <input
+        type="text"
+        id="search"
+        class="search-box"
+        placeholder="Search education services..."
+        onkeyup="searchServices()"
+    >
+
+    <!-- CATEGORY 1 -->
+    <div class="category">
+        <h2>1. Computer Fundamentals</h2>
+        <ul>
+            <li>Introduction to Computers</li>
+            <li>Computer Hardware Fundamentals</li>
+            <li>Computer Software Fundamentals</li>
+            <li>Input and Output Devices</li>
+            <li>Computer Memory and Storage</li>
+            <li>Operating System Fundamentals</li>
+            <li>Windows Basic Training</li>
+            <li>File and Folder Management</li>
+            <li>Computer Keyboard Shortcuts</li>
+            <li>Basic Computer Troubleshooting</li>
+            <li>Computer Components Identification</li>
+            <li>Computer Maintenance Basics</li>
+            <li>Computer Terminology Explanation</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 2 -->
+    <div class="category">
+        <h2>2. Office Application Training</h2>
+        <ul>
+            <li>Microsoft Word Training</li>
+            <li>Microsoft Excel Training</li>
+            <li>Microsoft PowerPoint Training</li>
+            <li>Microsoft Access Basics</li>
+            <li>Microsoft Outlook Basics</li>
+            <li>Document Formatting Training</li>
+            <li>Professional Letter Preparation</li>
+            <li>Excel Formula Training</li>
+            <li>Excel Chart Creation Training</li>
+            <li>PowerPoint Presentation Preparation</li>
+            <li>PDF Document Management</li>
+            <li>Office Application Troubleshooting</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 3 -->
+    <div class="category">
+        <h2>3. Programming Education</h2>
+        <ul>
+            <li>Introduction to Programming</li>
+            <li>Python Programming Basics</li>
+            <li>Java Programming Basics</li>
+            <li>C++ Programming Fundamentals</li>
+            <li>C Programming Fundamentals</li>
+            <li>JavaScript Programming Basics</li>
+            <li>PHP Programming Basics</li>
+            <li>HTML Fundamentals</li>
+            <li>CSS Fundamentals</li>
+            <li>Programming Logic and Algorithms</li>
+            <li>Object-Oriented Programming Basics</li>
+            <li>Debugging Fundamentals</li>
+            <li>Programming Practice Exercises</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 4 -->
+    <div class="category">
+        <h2>4. Website Development Training</h2>
+        <ul>
+            <li>Introduction to Web Development</li>
+            <li>HTML Page Creation Training</li>
+            <li>CSS Website Styling Training</li>
+            <li>JavaScript for Websites</li>
+            <li>Responsive Website Design Training</li>
+            <li>Website Navigation Creation</li>
+            <li>Website Forms Development</li>
+            <li>Website Layout Development</li>
+            <li>Website Search Function Development</li>
+            <li>Multi-Page Website Creation</li>
+            <li>Website Testing Basics</li>
+            <li>Website Hosting Fundamentals</li>
+            <li>Website Project Practice</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 5 -->
+    <div class="category">
+        <h2>5. Database Education</h2>
+        <ul>
+            <li>Introduction to Databases</li>
+            <li>Database Concepts Training</li>
+            <li>Relational Database Fundamentals</li>
+            <li>SQL Basics</li>
+            <li>SQL Query Practice</li>
+            <li>Database Table Creation</li>
+            <li>Database Relationships</li>
+            <li>Database Normalization Basics</li>
+            <li>MySQL Fundamentals</li>
+            <li>Microsoft Access Database Training</li>
+            <li>Database Backup Basics</li>
+            <li>Database Project Practice</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 6 -->
+    <div class="category">
+        <h2>6. Networking Education</h2>
+        <ul>
+            <li>Introduction to Computer Networks</li>
+            <li>LAN and WAN Fundamentals</li>
+            <li>Network Topologies</li>
+            <li>Network Devices Explanation</li>
+            <li>IP Address Fundamentals</li>
+            <li>TCP/IP Fundamentals</li>
+            <li>DNS Fundamentals</li>
+            <li>DHCP Fundamentals</li>
+            <li>Wi-Fi Configuration Basics</li>
+            <li>Router Configuration Fundamentals</li>
+            <li>Network Troubleshooting Basics</li>
+            <li>Internet and Network Concepts</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 7 -->
+    <div class="category">
+        <h2>7. Digital Skills & Technology</h2>
+        <ul>
+            <li>Internet Usage Training</li>
+            <li>Email Usage Training</li>
+            <li>Google Services Fundamentals</li>
+            <li>Online Research Skills</li>
+            <li>Digital Document Management</li>
+            <li>Cloud Storage Fundamentals</li>
+            <li>Online Collaboration Tools</li>
+            <li>Digital Communication Skills</li>
+            <li>Social Media Usage Education</li>
+            <li>Mobile Technology Fundamentals</li>
+            <li>Digital Safety Awareness</li>
+            <li>Artificial Intelligence Fundamentals</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 8 -->
+    <div class="category">
+        <h2>8. IT Academic & Practical Support</h2>
+        <ul>
+            <li>IT Subject Tutoring</li>
+            <li>Computer Science Fundamentals</li>
+            <li>Information Technology Fundamentals</li>
+            <li>Software Engineering Fundamentals</li>
+            <li>System Analysis and Design Basics</li>
+            <li>Data Structure Fundamentals</li>
+            <li>Algorithm Explanation</li>
+            <li>IT Project Guidance</li>
+            <li>Programming Assignment Guidance</li>
+            <li>Practical Computer Exercises</li>
+            <li>IT Study Material Preparation</li>
+            <li>Technology Question and Answer Support</li>
+            <li>IT Career Learning Guidance</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>IT Education Services | IT Services</p>
+</footer>
+
+<script>
+function searchServices() {
+    let input = document.getElementById("search").value.toLowerCase();
+    let categories = document.querySelectorAll(".category");
+
+    categories.forEach(function(category) {
+        let text = category.innerText.toLowerCase();
+
+        if (text.includes(input)) {
+            category.style.display = "";
+        } else {
+            category.style.display = "none";
+        }
+    });
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Services</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #102a43;
+            color: white;
+            text-align: center;
+            padding: 28px 15px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .category {
+            background: white;
+            padding: 18px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            box-shadow: 0 2px 7px #00000012;
+        }
+
+        .category h2 {
+            color: #087e8b;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .category li {
+            margin: 10px 0;
+            line-height: 1.5;
+        }
+
+        .back {
+            display: inline-block;
+            background: #087e8b;
+            color: white;
+            padding: 12px 18px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            text-align: center;
+            background: #102a43;
+            color: white;
+            padding: 18px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Security Services</h1>
+    <p>Computer Security, Data Protection and Cybersecurity Solutions</p>
+</header>
+
+<div class="container">
+
+    <a href="Service.html" class="back">← Back to Services</a>
+
+    <input
+        type="text"
+        id="search"
+        class="search-box"
+        placeholder="Search security services..."
+        onkeyup="searchServices()"
+    >
+
+    <!-- CATEGORY 1 -->
+    <div class="category">
+        <h2>1. Computer Security Services</h2>
+        <ul>
+            <li>Computer Security Configuration</li>
+            <li>Windows Security Settings</li>
+            <li>Antivirus Installation Guidance</li>
+            <li>Antivirus Update Support</li>
+            <li>Computer Security Scanning Guidance</li>
+            <li>Firewall Configuration</li>
+            <li>Operating System Security Updates</li>
+            <li>Computer User Account Protection</li>
+            <li>Administrator Account Security</li>
+            <li>Computer Security Maintenance</li>
+            <li>Safe Software Installation Guidance</li>
+            <li>Computer Security Troubleshooting</li>
+            <li>Device Security Best Practices</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 2 -->
+    <div class="category">
+        <h2>2. Mobile Device Security</h2>
+        <ul>
+            <li>Android Security Configuration</li>
+            <li>iPhone Security Settings Guidance</li>
+            <li>Mobile Screen Lock Configuration</li>
+            <li>Application Permission Review</li>
+            <li>Mobile Privacy Settings</li>
+            <li>Mobile Security Updates</li>
+            <li>Safe Application Installation Guidance</li>
+            <li>Mobile Data Protection</li>
+            <li>Lost Device Security Guidance</li>
+            <li>Mobile Security Awareness Training</li>
+            <li>Mobile Backup Security</li>
+            <li>Smartphone Privacy Protection</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 3 -->
+    <div class="category">
+        <h2>3. Account & Password Security</h2>
+        <ul>
+            <li>Email Account Security Guidance</li>
+            <li>Google Account Security Configuration</li>
+            <li>Social Media Account Security</li>
+            <li>Strong Password Creation Guidance</li>
+            <li>Password Manager Setup Guidance</li>
+            <li>Two-Factor Authentication Setup</li>
+            <li>Account Recovery Guidance</li>
+            <li>Login Activity Review</li>
+            <li>Suspicious Login Awareness</li>
+            <li>Account Privacy Configuration</li>
+            <li>Multi-Factor Authentication Education</li>
+            <li>Password Security Awareness Training</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 4 -->
+    <div class="category">
+        <h2>4. Network Security Services</h2>
+        <ul>
+            <li>Basic Network Security Configuration</li>
+            <li>Wi-Fi Security Configuration</li>
+            <li>Router Security Settings Guidance</li>
+            <li>Network Password Security</li>
+            <li>Network Access Control Basics</li>
+            <li>Firewall Fundamentals</li>
+            <li>Network Device Security Updates</li>
+            <li>Secure Network Sharing Configuration</li>
+            <li>Network Security Awareness</li>
+            <li>Basic Network Security Assessment</li>
+            <li>Network Security Documentation</li>
+            <li>Secure Internet Usage Guidance</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 5 -->
+    <div class="category">
+        <h2>5. Data Protection & Backup</h2>
+        <ul>
+            <li>Personal Data Protection Guidance</li>
+            <li>Data Backup Configuration</li>
+            <li>External Storage Backup Guidance</li>
+            <li>Cloud Backup Configuration</li>
+            <li>Data Recovery Options Guidance</li>
+            <li>File Permission Configuration</li>
+            <li>Secure File Storage Guidance</li>
+            <li>Data Privacy Awareness</li>
+            <li>Database Backup Guidance</li>
+            <li>Data Protection Best Practices</li>
+            <li>Secure Data Transfer Guidance</li>
+            <li>Data Loss Prevention Awareness</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 6 -->
+    <div class="category">
+        <h2>6. Website & Application Security</h2>
+        <ul>
+            <li>Website Security Fundamentals</li>
+            <li>Website SSL Configuration Guidance</li>
+            <li>Website Login Security Basics</li>
+            <li>Website User Access Management</li>
+            <li>Website Backup Guidance</li>
+            <li>Website Software Update Guidance</li>
+            <li>Basic Website Security Review</li>
+            <li>Web Application Security Awareness</li>
+            <li>Secure Website Development Practices</li>
+            <li>Website Privacy Policy Guidance</li>
+            <li>Application Security Fundamentals</li>
+            <li>Secure Form Development Practices</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 7 -->
+    <div class="category">
+        <h2>7. Cybersecurity Awareness & Prevention</h2>
+        <ul>
+            <li>Cybersecurity Awareness Training</li>
+            <li>Phishing Awareness Education</li>
+            <li>Email Scam Identification Guidance</li>
+            <li>Online Fraud Prevention Awareness</li>
+            <li>Social Engineering Awareness</li>
+            <li>Safe Internet Browsing Education</li>
+            <li>Online Privacy Education</li>
+            <li>Identity Protection Awareness</li>
+            <li>Cyberbullying Prevention Awareness</li>
+            <li>Digital Safety Education</li>
+            <li>Cybersecurity Best Practices</li>
+            <li>Security Incident Reporting Guidance</li>
+            <li>Basic Cyber Risk Awareness</li>
+        </ul>
+    </div>
+
+    <!-- CATEGORY 8 -->
+    <div class="category">
+        <h2>8. Security Learning & Technical Support</h2>
+        <ul>
+            <li>Introduction to Cybersecurity</li>
+            <li>Information Security Fundamentals</li>
+            <li>Computer Security Learning Resources</li>
+            <li>Network Security Fundamentals</li>
+            <li>Database Security Fundamentals</li>
+            <li>Ethical Hacking Concepts</li>
+            <li>Cybersecurity Career Guidance</li>
+            <li>Security Documentation Preparation</li>
+            <li>Basic Security Policy Preparation</li>
+            <li>Cybersecurity Project Guidance</li>
+            <li>Security Tools Introduction</li>
+            <li>Information Assurance Fundamentals</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>Security Services | IT Services</p>
+</footer>
+
+<script>
+function searchServices() {
+    let input = document.getElementById("search").value.toLowerCase();
+    let categories = document.querySelectorAll(".category");
+
+    categories.forEach(function(category) {
+        let text = category.innerText.toLowerCase();
+
+        if (text.includes(input)) {
+            category.style.display = "";
+        } else {
+            category.style.display = "none";
+        }
+    });
+}
+</script>
+
+</body>
+</html>

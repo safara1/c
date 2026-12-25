@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT Support Services</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #222;
+}
+
+header {
+    background: #123c69;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: 30px;
+}
+
+header p {
+    margin: 0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.back {
+    display: inline-block;
+    background: #123c69;
+    color: white;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.back:hover {
+    background: #20558b;
+}
+
+.search-box {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    margin-bottom: 25px;
+}
+
+.category {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 9px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.category h2 {
+    color: #123c69;
+    font-size: 21px;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 10px;
+}
+
+.category li {
+    margin: 11px 0;
+    line-height: 1.5;
+}
+
+footer {
+    background: #123c69;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+
+    .category {
+        padding: 15px;
+    }
+
+    .category h2 {
+        font-size: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>IT Support Services</h1>
+    <p>Reliable Computer Assistance and Technical Support</p>
+</header>
+
+<div class="container">
+
+<a href="Service.html" class="back">← Back to Services</a>
+
+<input
+    type="text"
+    id="searchInput"
+    class="search-box"
+    placeholder="Search IT support services..."
+    onkeyup="searchServices()"
+>
+
+<section class="category">
+<h2>1. General IT Support</h2>
+<ul>
+<li>Basic Computer Technical Support</li>
+<li>Computer Setup Assistance</li>
+<li>Basic IT Problem Diagnosis</li>
+<li>Software Usage Assistance</li>
+<li>Hardware Usage Guidance</li>
+<li>IT Help and Technical Consultation</li>
+<li>Basic Computer Maintenance Guidance</li>
+<li>Technology Problem Identification</li>
+<li>Computer User Assistance</li>
+<li>Basic IT Support for Students</li>
+</ul>
+</section>
+
+<section class="category">
+<h2>2. Computer Troubleshooting</h2>
+<ul>
+<li>Slow Computer Problem Diagnosis</li>
+<li>Computer Startup Problem Diagnosis</li>
+<li>Windows Error Troubleshooting</li>
+<li>Computer Freezing Problem Diagnosis</li>
+<li>Keyboard and Mouse Problem Diagnosis</li>
+<li>Monitor Display Problem Diagnosis</li>
+<li>Computer Sound Problem Troubleshooting</li>
+<li>USB Device Connection Troubleshooting</li>
+<li>Basic Computer Performance Improvement</li>
+<li>Computer Restart and Shutdown Problem Diagnosis</li>
+</ul>
+</section>
+
+<section class="category">
+<h2>3. Software Support</h2>
+<ul>
+<li>Software Installation Assistance</li>
+<li>Software Uninstallation Assistance</li>
+<li>Application Update Support</li>
+<li>Software Compatibility Checking</li>
+<li>Default Application Configuration</li>
+<li>PDF Reader Installation Support</li>
+<li>Office Application Setup Assistance</li>
+<li>Browser Installation and Configuration</li>
+<li>Software Error Diagnosis</li>
+<li>Basic Application Usage Training</li>
+</ul>
+</section>
+
+<section class="category">
+<h2>4. Operating System Support</h2>
+<ul>
+<li>Windows Basic Configuration</li>
+<li>Windows User Account Setup</li>
+<li>Windows Update Assistance</li>
+<li>Windows Settings Configuration</li>
+<li>Desktop Customization</li>
+<li>Taskbar and Start Menu Configuration</li>
+<li>Windows File Explorer Support</li>
+<li>Basic Driver Installation</li>
+<li>Operating System Troubleshooting</li>
+<li>Windows Backup Guidance</li>
+</ul>
+</section>
+
+<section class="category">
+<h2>5. Printer & Peripheral Support</h2>
+<ul>
+<li>Printer Installation Assistance</li>
+<li>Printer Driver Installation</li>
+<li>Printer Connection Troubleshooting</li>
+<li>Printer Sharing Configuration</li>
+<li>Scanner Installation Assistance</li>
+<li>Keyboard and Mouse Setup</li>
+<li>Webcam Installation Support</li>
+<li>Speaker and Headphone Configuration</li>
+<li>External Storage Connection Support</li>
+<li>Peripheral Device Troubleshooting</li>
+</ul>
+</section>
+
+<section class="category">
+<h2>6. Internet & Email Support</h2>
+<ul>
+<li>Internet Connection Troubleshooting</li>
+<li>Browser Configuration Support</li>
+<li>Email Account Setup Assistance</li>
+<li>Email Application Configuration</li>
+<li>Email Sending and Receiving Troubleshooting</li>
+<li>Wi-Fi Connection Assistance</li>
+<li>Browser Cache and Cookie Management</li>
+<li>Basic Download Problem Troubleshooting</li>
+<li>Internet Settings Configuration</li>
+<li>Online Service Usage Guidance</li>
+</ul>
+</section>
+
+<section class="category">
+<h2>7. Data & File Support</h2>
+<ul>
+<li>File Organization Assistance</li>
+<li>Folder Creation and Management</li>
+<li>File Copying and Moving Assistance</li>
+<li>File Format Conversion</li>
+<li>PDF File Management</li>
+<li>Document Backup Assistance</li>
+<li>USB Flash Drive Usage Support</li>
+<li>External Hard Drive Setup Assistance</li>
+<li>Basic File Recovery Guidance</li>
+<li>Data Transfer Between Devices</li>
+</ul>
+</section>
+
+<section class="category">
+<h2>8. Remote & User Support</h2>
+<ul>
+<li>Remote Technical Assistance with User Permission</li>
+<li>Online Computer Support Guidance</li>
+<li>Step-by-Step Computer Problem Assistance</li>
+<li>Basic Smartphone-to-Computer Connection Support</li>
+<li>Computer User Training</li>
+<li>Software Usage Demonstration</li>
+<li>Basic IT Documentation Preparation</li>
+<li>Technical Instructions Preparation</li>
+<li>IT Problem Reporting Assistance</li>
+<li>Basic Technology Consultation</li>
+</ul>
+</section>
+
+</div>
+
+<footer>
+    <p>IT Support Services</p>
+    <p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+function searchServices() {
+    let input = document.getElementById("searchInput")
+        .value.toLowerCase();
+
+    let categories = document.querySelectorAll(".category");
+
+    categories.forEach(function(category) {
+        let text = category.innerText.toLowerCase();
+
+        category.style.display =
+            text.includes(input) ? "block" : "none";
+    });
+}
+</script>
+
+</body>
+</html>

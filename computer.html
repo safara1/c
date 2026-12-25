@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Services</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #102a43;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .category {
+            background: white;
+            padding: 18px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            box-shadow: 0 2px 7px #00000012;
+        }
+
+        .category h2 {
+            color: #087e8b;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .category ul {
+            padding-left: 22px;
+        }
+
+        .category li {
+            margin: 10px 0;
+            line-height: 1.5;
+        }
+
+        .back {
+            display: inline-block;
+            background: #087e8b;
+            color: white;
+            padding: 12px 18px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            text-align: center;
+            background: #102a43;
+            color: white;
+            padding: 18px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Computer Services</h1>
+    <p>Computer Support, Solutions and Technical Guidance</p>
+</header>
+
+<div class="container">
+
+    <a href="Service.html" class="back">← Back to Services</a>
+
+    <input
+        type="text"
+        id="search"
+        class="search-box"
+        placeholder="Search computer services..."
+        onkeyup="searchServices()"
+    >
+
+    <div class="category">
+        <h2>1. Computer Setup & Configuration</h2>
+        <ul>
+            <li>New Computer Setup</li>
+            <li>Desktop Computer Configuration</li>
+            <li>Laptop Configuration</li>
+            <li>Computer User Account Creation</li>
+            <li>Administrator Account Setup</li>
+            <li>Computer Name Configuration</li>
+            <li>Date and Time Configuration</li>
+            <li>Keyboard and Mouse Configuration</li>
+            <li>Display Settings Configuration</li>
+            <li>Screen Resolution Adjustment</li>
+            <li>Power Management Configuration</li>
+            <li>Printer Connection Setup</li>
+            <li>External Device Configuration</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>2. Software Installation & Updates</h2>
+        <ul>
+            <li>Software Installation</li>
+            <li>Software Uninstallation</li>
+            <li>Microsoft Office Installation</li>
+            <li>Web Browser Installation</li>
+            <li>PDF Reader Installation</li>
+            <li>Media Player Installation</li>
+            <li>Antivirus Software Installation</li>
+            <li>Programming Software Installation</li>
+            <li>Graphics Software Installation</li>
+            <li>Driver Installation</li>
+            <li>Software Updates</li>
+            <li>Application Compatibility Checking</li>
+            <li>Default Application Configuration</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>3. Hardware & Peripheral Support</h2>
+        <ul>
+            <li>Computer Hardware Identification</li>
+            <li>RAM Information and Compatibility</li>
+            <li>Hard Disk Information</li>
+            <li>SSD Information and Compatibility</li>
+            <li>Processor Information</li>
+            <li>Motherboard Information</li>
+            <li>Monitor Connection Support</li>
+            <li>Keyboard Troubleshooting</li>
+            <li>Mouse Troubleshooting</li>
+            <li>Printer Support</li>
+            <li>Scanner Support</li>
+            <li>Speaker and Headphone Support</li>
+            <li>USB Device Troubleshooting</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>4. Troubleshooting & Maintenance</h2>
+        <ul>
+            <li>Slow Computer Troubleshooting</li>
+            <li>Computer Freezing Solutions</li>
+            <li>Computer Restart Problems</li>
+            <li>Computer Startup Problems</li>
+            <li>Blue Screen Error Guidance</li>
+            <li>Application Not Responding Solutions</li>
+            <li>Disk Space Problems</li>
+            <li>Temporary File Management</li>
+            <li>Computer Performance Monitoring</li>
+            <li>System Error Troubleshooting</li>
+            <li>Windows Update Troubleshooting</li>
+            <li>Computer Maintenance Guidance</li>
+            <li>Overheating Problem Diagnosis</li>
+            <li>Computer Shutdown Problems</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>5. Operating System & File Management</h2>
+        <ul>
+            <li>Windows Installation Guidance</li>
+            <li>Windows Activation Information</li>
+            <li>Windows Settings Configuration</li>
+            <li>Operating System Information</li>
+            <li>File and Folder Creation</li>
+            <li>File Copying and Moving</li>
+            <li>File Compression and Extraction</li>
+            <li>File Extension Identification</li>
+            <li>Hidden File Management</li>
+            <li>File Permission Management</li>
+            <li>Recycle Bin Management</li>
+            <li>Disk Partition Information</li>
+            <li>File Search and Organization</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>6. Internet & Connectivity</h2>
+        <ul>
+            <li>Wi-Fi Connection Setup</li>
+            <li>Ethernet Connection Setup</li>
+            <li>Internet Connection Troubleshooting</li>
+            <li>Network Adapter Configuration</li>
+            <li>IP Address Information</li>
+            <li>DNS Configuration Guidance</li>
+            <li>Browser Configuration</li>
+            <li>Internet Speed Testing Guidance</li>
+            <li>Bluetooth Connection Support</li>
+            <li>Mobile Hotspot Connection</li>
+            <li>Network Sharing Configuration</li>
+            <li>File Sharing Between Computers</li>
+            <li>Internet Browser Troubleshooting</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>7. Security & Backup</h2>
+        <ul>
+            <li>Computer Security Basics</li>
+            <li>Virus and Malware Awareness</li>
+            <li>Antivirus Scanning Guidance</li>
+            <li>Firewall Configuration</li>
+            <li>Windows Security Configuration</li>
+            <li>Password Security Guidance</li>
+            <li>Data Backup Guidance</li>
+            <li>External Storage Backup</li>
+            <li>Cloud Backup Information</li>
+            <li>System Restore Guidance</li>
+            <li>Windows Recovery Options</li>
+            <li>Safe Internet Usage</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>8. Learning & Technical Guidance</h2>
+        <ul>
+            <li>Computer Basics</li>
+            <li>Computer Hardware Fundamentals</li>
+            <li>Computer Software Fundamentals</li>
+            <li>Operating System Fundamentals</li>
+            <li>Windows Keyboard Shortcuts</li>
+            <li>Command Prompt Basics</li>
+            <li>Computer Terminology</li>
+            <li>Computer Specifications Explanation</li>
+            <li>Introduction to Programming</li>
+            <li>Computer Networking Basics</li>
+            <li>Database Fundamentals</li>
+            <li>Computer Science Learning Resources</li>
+            <li>Information Technology Learning Resources</li>
+            <li>Computer Problem-Solving Guidance</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>Computer Services | IT Services</p>
+</footer>
+
+<script>
+function searchServices() {
+    let input = document.getElementById("search").value.toLowerCase();
+    let categories = document.querySelectorAll(".category");
+
+    categories.forEach(function(category) {
+        let text = category.innerText.toLowerCase();
+
+        if (text.includes(input)) {
+            category.style.display = "";
+        } else {
+            category.style.display = "none";
+        }
+    });
+}
+</script>
+
+</body>
+</html>

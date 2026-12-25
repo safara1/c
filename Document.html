@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Document typing, editing, formatting, PDF conversion, printing, scanning and digital document organization services.">
+<title>Document Services | Digital Services</title>
+<style>
+:root{--navy:#10243a;--blue:#1769aa;--cyan:#16a6b6;--ink:#203044;--muted:#65758b;--bg:#f4f7fb;--line:#e4eaf1}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1050px,92%);margin:auto}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 4px 16px #07182b26}.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;font-size:1.2rem}.brand span{color:#55d4df}nav{display:flex;gap:22px}nav a{color:#e8f0f8;font-size:.94rem}nav a:hover,nav a.active{color:#67e0e5}.menu{display:none;background:transparent;color:white;border:1px solid #ffffff55;border-radius:8px;padding:8px 12px;font-size:1.1rem}
+.hero{background:linear-gradient(125deg,#10243a,#145b85 65%,#16a6b6);color:white;padding:62px 0}.eyebrow{color:#a7f1ee;text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:700}h1{font-size:clamp(2.2rem,5vw,3.3rem);line-height:1.12;margin:12px 0}.hero p{max-width:700px;color:#e1edf6;font-size:1.05rem;margin:0}.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.stat{background:#ffffff18;border:1px solid #ffffff35;border-radius:10px;padding:9px 14px;font-size:.9rem}
+main{padding:38px 0 68px}.intro{text-align:center;max-width:720px;margin:0 auto 24px}.intro h2{font-size:1.8rem;color:var(--navy);margin:0 0 7px}.intro p{margin:0;color:var(--muted)}.search{max-width:600px;margin:24px auto 30px;position:relative}.search input{width:100%;padding:15px 18px 15px 46px;border:1px solid var(--line);border-radius:12px;font-size:1rem;outline:none;box-shadow:0 6px 22px #1734510c}.search input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #16a6b622}.search span{position:absolute;left:16px;top:10px;font-size:1.35rem;color:var(--muted)}
+.group{background:white;border:1px solid var(--line);border-radius:16px;margin:18px 0;padding:22px 24px;box-shadow:0 8px 24px #17345108}.group-head{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:12px}.group-icon{width:48px;height:48px;border-radius:13px;background:#e8f6f8;display:grid;place-items:center;font-size:1.45rem;flex-shrink:0}.kicker{font-size:.7rem;letter-spacing:1.5px;color:var(--cyan);font-weight:800;margin:0}.group h2{font-size:1.22rem;color:var(--navy);margin:1px 0 0}.count{margin-left:auto;color:var(--muted);font-size:.82rem;white-space:nowrap}ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px}li{display:flex;align-items:flex-start;gap:12px;padding:9px 0;border-bottom:1px solid #eef2f6;font-size:.94rem}.number{font-size:.76rem;color:var(--blue);font-weight:800;background:#edf5fb;border-radius:6px;padding:3px 6px;min-width:29px;text-align:center}.empty{display:none;text-align:center;padding:28px;color:var(--muted)}.bottom{margin-top:30px;background:#eaf4fb;border:1px solid #d7e9f5;border-radius:14px;padding:20px;color:#38536c}.bottom strong{color:var(--navy)}.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.btn{display:inline-block;padding:11px 18px;border-radius:9px;background:var(--blue);color:white;font-weight:700}.btn.secondary{background:#e6f4f6;color:#12566b}footer{background:#0b1c2d;color:#c7d4e1;padding:22px 0;text-align:center;font-size:.9rem}
+@media(max-width:650px){.nav{min-height:64px}.menu{display:block}nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy);padding:16px 4%;flex-direction:column;gap:14px}nav.open{display:flex}.hero{padding:48px 0}.group{padding:18px 16px}ol{grid-template-columns:1fr}.count{font-size:.75rem}}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="Home.html">Digital <span>Services</span></a>
+<button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav><a href="Home.html">Home</a><a href="About.html">About</a><a class="active" href="Service.html">Services</a><a href="Contact.html">Contact</a></nav></div></header>
+<section class="hero"><div class="wrap"><div class="eyebrow">Digital Services / Documents</div><h1>Document Services</h1>
+<p>Practical support for creating, editing, formatting, converting, printing and organizing digital documents.</p>
+<div class="stats"><span class="stat">65 listed services</span><span class="stat">6 service categories</span><span class="stat">Mobile-friendly page</span></div></div></section>
+<main class="wrap"><div class="intro"><h2>Explore Document Services</h2><p>Browse the service list below or search for a particular document task.</p></div>
+<div class="search"><span>⌕</span><input id="filter" type="search" placeholder="Search document services..." aria-label="Search document services"></div>
+<div id="groups">
+    <section class="group" data-group="document creation &amp; typing">
+      <div class="group-head"><span class="group-icon">✍️</span><div><p class="kicker">CATEGORY 01</p><h2>Document Creation &amp; Typing</h2></div><span class="count">12 services</span></div>
+      <ol><li><span class="number">01</span><span>General document typing</span></li>
+<li><span class="number">02</span><span>Business letter preparation</span></li>
+<li><span class="number">03</span><span>Formal application letter typing</span></li>
+<li><span class="number">04</span><span>Personal statement typing</span></li>
+<li><span class="number">05</span><span>Meeting minutes preparation</span></li>
+<li><span class="number">06</span><span>Report typing</span></li>
+<li><span class="number">07</span><span>Project proposal typing</span></li>
+<li><span class="number">08</span><span>Research paper typing</span></li>
+<li><span class="number">09</span><span>Assignment formatting</span></li>
+<li><span class="number">10</span><span>Thesis and dissertation formatting</span></li>
+<li><span class="number">11</span><span>CV and résumé preparation</span></li>
+<li><span class="number">12</span><span>Cover letter preparation</span></li></ol>
+    </section>
+    <section class="group" data-group="document editing &amp; formatting">
+      <div class="group-head"><span class="group-icon">📝</span><div><p class="kicker">CATEGORY 02</p><h2>Document Editing &amp; Formatting</h2></div><span class="count">11 services</span></div>
+      <ol><li><span class="number">01</span><span>Grammar and spelling review</span></li>
+<li><span class="number">02</span><span>Document proofreading</span></li>
+<li><span class="number">03</span><span>Page layout formatting</span></li>
+<li><span class="number">04</span><span>Font and paragraph formatting</span></li>
+<li><span class="number">05</span><span>Heading and style formatting</span></li>
+<li><span class="number">06</span><span>Page numbering setup</span></li>
+<li><span class="number">07</span><span>Table of contents creation</span></li>
+<li><span class="number">08</span><span>Header and footer setup</span></li>
+<li><span class="number">09</span><span>References and bibliography formatting</span></li>
+<li><span class="number">10</span><span>Table formatting</span></li>
+<li><span class="number">11</span><span>Document template creation</span></li></ol>
+    </section>
+    <section class="group" data-group="pdf &amp; file conversion">
+      <div class="group-head"><span class="group-icon">📑</span><div><p class="kicker">CATEGORY 03</p><h2>PDF &amp; File Conversion</h2></div><span class="count">11 services</span></div>
+      <ol><li><span class="number">01</span><span>Word to PDF conversion</span></li>
+<li><span class="number">02</span><span>PDF to Word conversion</span></li>
+<li><span class="number">03</span><span>Image to PDF conversion</span></li>
+<li><span class="number">04</span><span>PDF merging</span></li>
+<li><span class="number">05</span><span>PDF page splitting</span></li>
+<li><span class="number">06</span><span>PDF compression</span></li>
+<li><span class="number">07</span><span>PDF page rotation</span></li>
+<li><span class="number">08</span><span>PDF password protection guidance</span></li>
+<li><span class="number">09</span><span>PDF form preparation</span></li>
+<li><span class="number">10</span><span>Document file format conversion</span></li>
+<li><span class="number">11</span><span>Scanned PDF text recognition (OCR)</span></li></ol>
+    </section>
+    <section class="group" data-group="printing &amp; scanning">
+      <div class="group-head"><span class="group-icon">🖨️</span><div><p class="kicker">CATEGORY 04</p><h2>Printing &amp; Scanning</h2></div><span class="count">10 services</span></div>
+      <ol><li><span class="number">01</span><span>Document printing preparation</span></li>
+<li><span class="number">02</span><span>Print layout adjustment</span></li>
+<li><span class="number">03</span><span>Scanning documents</span></li>
+<li><span class="number">04</span><span>Scanned document cleanup</span></li>
+<li><span class="number">05</span><span>Photocopy-ready document preparation</span></li>
+<li><span class="number">06</span><span>Double-sided printing setup</span></li>
+<li><span class="number">07</span><span>Document size and paper setup</span></li>
+<li><span class="number">08</span><span>Image and document resolution checking</span></li>
+<li><span class="number">09</span><span>Print-ready file preparation</span></li>
+<li><span class="number">10</span><span>Basic printer setup assistance</span></li></ol>
+    </section>
+    <section class="group" data-group="forms, tables &amp; presentations">
+      <div class="group-head"><span class="group-icon">📋</span><div><p class="kicker">CATEGORY 05</p><h2>Forms, Tables &amp; Presentations</h2></div><span class="count">10 services</span></div>
+      <ol><li><span class="number">01</span><span>Form creation</span></li>
+<li><span class="number">02</span><span>Fillable form preparation</span></li>
+<li><span class="number">03</span><span>Data table creation in documents</span></li>
+<li><span class="number">04</span><span>Simple invoice template creation</span></li>
+<li><span class="number">05</span><span>Receipt template preparation</span></li>
+<li><span class="number">06</span><span>Certificate layout preparation</span></li>
+<li><span class="number">07</span><span>Timetable creation</span></li>
+<li><span class="number">08</span><span>Presentation slide formatting</span></li>
+<li><span class="number">09</span><span>Presentation to PDF conversion</span></li>
+<li><span class="number">10</span><span>Simple document-based checklist creation</span></li></ol>
+    </section>
+    <section class="group" data-group="digital document organization">
+      <div class="group-head"><span class="group-icon">🗂️</span><div><p class="kicker">CATEGORY 06</p><h2>Digital Document Organization</h2></div><span class="count">11 services</span></div>
+      <ol><li><span class="number">01</span><span>Document file organization</span></li>
+<li><span class="number">02</span><span>File naming and folder structure setup</span></li>
+<li><span class="number">03</span><span>Document backup guidance</span></li>
+<li><span class="number">04</span><span>Duplicate file identification</span></li>
+<li><span class="number">05</span><span>Document sharing and export guidance</span></li>
+<li><span class="number">06</span><span>Basic cloud document organization</span></li>
+<li><span class="number">07</span><span>Document version labeling</span></li>
+<li><span class="number">08</span><span>Basic digital document accessibility checks</span></li>
+<li><span class="number">09</span><span>Document archive preparation</span></li>
+<li><span class="number">10</span><span>Safe document transfer guidance</span></li>
+<li><span class="number">11</span><span>Document metadata review</span></li></ol>
+    </section></div><div class="empty" id="empty">No matching document service found. Try a different keyword.</div>
+<div class="bottom"><strong>Need another IT service?</strong><br>Return to the main services page to explore computer, website, mobile, design, data and other technology categories.
+<div class="links"><a class="btn" href="Service.html">All Services</a><a class="btn secondary" href="Home.html">Home Page</a></div></div></main>
+<footer><div class="wrap">© 2026 Digital Services. Keep Learning. Keep Practising. Keep Innovating.</div></footer>
+<script>
+const input=document.getElementById('filter'),groups=[...document.querySelectorAll('.group')],empty=document.getElementById('empty');
+input.addEventListener('input',()=>{
+ const q=input.value.trim().toLowerCase();let total=0;
+ groups.forEach(group=>{
+  let visible=0;
+  [...group.querySelectorAll('li')].forEach(item=>{
+   const show=item.textContent.toLowerCase().includes(q);item.style.display=show?'flex':'none';if(show)visible++;
+  });
+  group.style.display=visible?'block':'none';total+=visible;
+ });
+ empty.style.display=total?'none':'block';
+});
+</script></body></html>
